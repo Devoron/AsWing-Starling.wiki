@@ -1,4 +1,4 @@
-LayoutManager.as
+[LayoutManager](https://github.com/Devoron/AsWing-Starling/blob/master/layouts/LayoutManager.as)
 
 [BorderLayout](https://github.com/Devoron/AsWing-Starling/blob/master/layouts/BorderLayout.as)
 
