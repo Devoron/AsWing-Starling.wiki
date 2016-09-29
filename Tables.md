@@ -1,4 +1,4 @@
-**JTable**, **TableModel**, **TableCellEditor**
+**[JTable](https://github.com/Devoron/AsWing-Starling/tree/master/components/table/JTable.as)**, **[TableModel](https://github.com/Devoron/AsWing-Starling/tree/master/components/table/TableModel.as)**, **[TableCellEditor](https://github.com/Devoron/AsWing-Starling/blob/master/components/table/TableCellEditor.as)**
 
 
 Таблица **JTable** позволяет отображать двухмерную информацию в виде строк и столбцов, настраивать и сортировать данные, выводить их в любом подходящем виде, управлять заголовками таблицы и ее выделенными элементами.
